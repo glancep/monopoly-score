@@ -1,0 +1,12 @@
+.mono_add, .mono_add_conf, .mono_del, .mono_del_conf {padding-left: 40px;}
+.mono_add {background: url(../img/add.png) no-repeat 20px center;}
+.mono_add_conf {background: url(../img/add_conf.png) no-repeat 4px center;}
+.mono_del {background: url(../img/del.png) no-repeat 20px center;}
+.mono_del_conf {background: url(../img/del_conf.png) no-repeat 4px center;}
+.mono_neg small {color: #f00; font-weight: bold;}
+.edgetoedge li {font-weight: normal;}
+.mono_player {padding-left: 20px;}
+.mono_win {background: url(../img/award_star_gold.png) no-repeat 4px center;}
+#divTransferAmount ul.rounded.individual li {font-size: 2em;}
+#amount {float: right; font-size: 2em;}
+#amount li {font-weight: bold; text-align: center;}

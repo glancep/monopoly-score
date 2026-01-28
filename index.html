@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html manifest="mono.manifest">
+	<head>
+		<title>Monopoly</title>
+		<meta charset="utf-8" />
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0;"/>
+		<link rel="apple-touch-icon-precomposed" href="img/appicon.png" />
+		<link rel="apple-touch-startup-image" href="img/appstartup.png" />
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+		<script type="text/javascript" src="js/jqtouch.min.js"></script>
+		<link rel="stylesheet" href="css/jqtouch.min.css" />
+		<link rel="stylesheet" href="css/theme.min.css" />
+		<link rel="stylesheet" href="css/monopoly.css" />
+		<script type="text/javascript">var jqt = $.jQTouch();</script>
+		<script type="text/javascript" src="js/monopoly.js"></script>
+	</head>
+	<body>
+		<div id="divMain">
+			<div class="toolbar">
+				<a href="#divLog" class="button leftButton slideup">Log</a>
+				<h1>Monopoly</h1>
+				<a href="#divAddRemove" class="button slide">Players</a>
+			</div>
+			<h2>Choose From:</h2>
+			<ul id="playerList" class="rounded">
+			</ul>
+			<ul class="rounded">
+				<li><a id="btnReset" href="#" class="grayButton">Reset Game</a></li>
+			</ul>
+		</div>
+
+		<div id="divAddRemove">
+			<div class="toolbar">
+				<a href="#" class="cancel">Cancel</a>
+				<h1>Players</h1>
+				<a id="btnDone" href="#" class="button">Done</a>
+			</div>
+			<h2>Tap to add/remove</h2>
+			<ul id="addRemoveList" class="rounded">
+			</ul>
+			<ul class="rounded">
+				<li><a href="#divManage" class="grayButton">Manage Players</a></li>
+			</ul>
+		</div>
+
+		<div id="divManage">
+			<div class="toolbar">
+				<a href="#" class="cancel">Cancel</a>
+				<h1>Manage Players</h1>
+				<a id="btnDone" href="#" class="button">Done</a>
+			</div>
+			<h2>Tap to remove</h2>
+			<ul id="removeList" class="rounded">
+			</ul>
+			<h2>New Player</h2>
+			<ul class="rounded">
+				<li><input type="text" id="txtNewPlayer" placeholder="New Player Name" /></li>
+				<li><a id="btnSavePlayer" href="#" class="grayButton">Add</a></li>
+			</ul>
+		</div>
+
+		<div id="divTransferTo">
+			<div class="toolbar">
+				<a href="#" class="back button">Back</a>
+				<h1>To...</h1>
+			</div>
+			<h2>From <span id="fromName"></span></h2>
+			<h2>Choose To:</h2>
+			<ul id="transferList" class="rounded">
+			</ul>
+		</div>
+
+		<div id="divTransferAmount">
+			<div class="toolbar">
+				<a href="#" class="back button">Back</a>
+				<h1>Amount</h1>
+				<a id="btnTransfer" href="#" class="button">Transfer</a>
+			</div>
+			<ul class="rounded" id="amount">
+				<li>$0</li>
+			</ul>
+			<h2>From <span id="fromName"></span> <span id="fromRemain"></span></h2>
+			<h2>To <span id="toName"></span> <span id="toRemain"></span></h2>
+			<ul class="rounded individual">
+				<li><a href="#">$1</a></li>
+				<li><a href="#">$5</a></li>
+			</ul>
+			<ul class="rounded individual">
+				<li><a href="#">$10</a></li>
+				<li><a href="#">$20</a></li>
+			</ul>
+			<ul class="rounded individual">
+				<li><a href="#">$50</a></li>
+				<li><a href="#">$75</a></li>
+			</ul>
+			<ul class="rounded individual">
+				<li><a href="#">$100</a></li>
+				<li><a href="#">$200</a></li>
+			</ul>
+			<ul class="rounded individual">
+				<li><a href="#">$500</a></li>
+				<li><a id="btnAllIn" href="#"></a></li>
+			</ul>
+			<ul class="rounded">
+				<li><a id="btnReset" href="#">Reset</a></li>
+			</ul>
+		</div>
+
+		<div id="divLog">
+			<div class="toolbar">
+				<a href="#" class="back button">Back</a>
+				<h1>Log</h1>
+				<a id="btnRollback" href="#" class="button">Undo</a>
+			</div>
+			<h2>Most recent transfers:</h2>
+			<ul id="logList" class="edgetoedge">
+			</ul>
+		</div>
+
+	</body>
+</html>

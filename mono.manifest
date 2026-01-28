@@ -1,0 +1,44 @@
+CACHE MANIFEST
+# v1.17
+
+# html
+/mono/
+/mono/#divMain
+index.html
+
+# js
+js/jquery.min.js
+js/jqtouch.min.js
+js/monopoly.js
+
+# css
+css/jqtouch.min.css
+css/theme.min.css
+css/monopoly.css
+css/img/backButton.png
+css/img/blueButton.png
+css/img/cancel.png
+css/img/chevron.png
+css/img/grayButton.png
+css/img/listArrowSel.png
+css/img/listGroup.png
+css/img/loading.gif
+css/img/on_off.png
+css/img/pinstripes.png
+css/img/selection.png
+css/img/thumb.png
+css/img/toggle.png
+css/img/toggleOn.png
+css/img/toolbar.png
+css/img/toolButton.png
+css/img/whiteButton.png
+
+# img
+img/add.png
+img/add_conf.png
+img/del.png
+img/del_conf.png
+img/appicon.png
+img/appstartup.png
+img/award_star_gold.png
+
